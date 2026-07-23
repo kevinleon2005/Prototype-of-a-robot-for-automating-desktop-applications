@@ -1,0 +1,32 @@
+2026-07-06 11:21:12 - ERROR - System.IO.IOException: The process cannot access the file 'C:\Fuentes\UnitTestFlexoScanner\debug.log' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.OpenHandle(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize)
+   at System.IO.File.WriteToFile(String path, FileMode mode, String contents, Encoding encoding)
+   at FlexoScannerIndustrial.Helpers.LogHelper.Info(String message) in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Helpers\LogHelper.cs:line 14
+   at FlexoScannerIndustrial.Services.ApiRepository.SendData(SolicitudDto request) in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Services\ApiRepository.cs:line 23
+   at FlexoScannerIndustrial.FormScanning.SendDataApiAsync() in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Forms\FormScanning.cs:line 881
+2026-07-06 11:57:26 - ERROR - System.IO.FileNotFoundException: Could not find file 'C:\Users\Kevin.leon\Downloads\CUND_4911_Output3Port.csv'.
+File name: 'C:\Users\Kevin.leon\Downloads\CUND_4911_Output3Port.csv'
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at FlexoScannerIndustrial.FormScanning.Scan(String path, Int32 lineaInicial, CancellationToken token) in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Forms\FormScanning.cs:line 274
+2026-07-06 11:57:54 - ERROR - System.IO.FileNotFoundException: Could not find file 'C:\Users\Kevin.leon\Downloads\CUND_4811_Output3Port.csv'.
+File name: 'C:\Users\Kevin.leon\Downloads\CUND_4811_Output3Port.csv'
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at FlexoScannerIndustrial.FormScanning.Scan(String path, Int32 lineaInicial, CancellationToken token) in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Forms\FormScanning.cs:line 274
+2026-07-07 09:42:47 - ERROR - System.IO.IOException: The process cannot access the file 'C:\Fuentes\UnitTestFlexoScanner\debug.log' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.OpenHandle(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize)
+   at System.IO.File.WriteToFile(String path, FileMode mode, String contents, Encoding encoding)
+   at FlexoScannerIndustrial.Helpers.LogHelper.Info(String message) in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Helpers\LogHelper.cs:line 14
+   at FlexoScannerIndustrial.Services.ApiRepository.SendData(SolicitudDto request) in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Services\ApiRepository.cs:line 23
+   at FlexoScannerIndustrial.FormScanning.SendDataApiAsync() in C:\Fuentes\FlexoScanner\FlexoScannerIndustrial\Forms\FormScanning.cs:line 881

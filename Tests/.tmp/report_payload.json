@@ -1,0 +1,39 @@
+{
+  "System": "Sistema Chance",
+  "Environment": "Pruebas",
+  "Ticket": "No aplica",
+  "Attempt": "1",
+  "Tester": "Kevin Kaleth Leon Hernández",
+  "Applicant": "Sosleny Paola Avila Bravo",
+  "Data": [
+    {
+      "TestName": "LoginOK",
+      "Url": "/api/User/Authenticate",
+      "HttpMethod": "POST",
+      "Input": {
+        "user": "prueba.ti",
+        "password": "***"
+      },
+      "StatusCode": 200,
+      "Output": {
+        "success": true,
+        "message": "Usuario autenticado",
+        "detail": "El usuario Prueba.Ti se ha autenticado correctamente.",
+        "result": {
+          "clientOut": null,
+          "idUser": "12345678",
+          "userName": "Prueba.Ti",
+          "name": "Prueba",
+          "lastName": "Ti",
+          "role": "Supervisor",
+          "token": "***",
+          "autClient": "1,2"
+        }
+      },
+      "AllAssertionsPassed": true,
+      "Description": "Debe permitir acceso a un usuario con sus credenciales válidas.",
+      "BeforeImagePath": "C:\\Fuentes\\UnitTestChance\\Tests\\Tests\\Tests\\Reports\\screenshots\\before_login_ok_20260304_123140_523475_77f530.png",
+      "AfterImagePath": "C:\\Fuentes\\UnitTestChance\\Tests\\Tests\\Tests\\Reports\\screenshots\\after_login_ok_20260304_123153_474471_818231.png"
+    }
+  ]
+}

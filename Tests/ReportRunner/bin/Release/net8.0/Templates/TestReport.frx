@@ -1,0 +1,344 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="05/23/2023 16:21:22" ReportInfo.Modified="03/04/2026 14:25:00" ReportInfo.CreatorVersion="2024.2.0.0">
+  <Dictionary>
+    <BusinessObjectDataSource Name="TestCaseReport" ReferenceName="TestCaseReport" DataType="System.Int32" Enabled="true">
+      <Column Name="TestName" DataType="System.String"/>
+      <Column Name="Url" DataType="System.String"/>
+      <Column Name="HttpMethod" DataType="System.String"/>
+      <Column Name="Input" DataType="System.Object"/>
+      <Column Name="StatusCode" DataType="System.Int32"/>
+      <Column Name="Output" DataType="System.Object"/>
+      <Column Name="AllAssertionsPassed" DataType="System.Boolean"/>
+      <Column Name="Description" DataType="System.String"/>
+      <Column Name="BeforeImagePath" DataType="System.String"/>
+      <Column Name="AfterImagePath" DataType="System.String"/>
+    </BusinessObjectDataSource>
+
+    <Parameter Name="System" DataType="System.String" AsString=""/>
+    <Parameter Name="Environment" DataType="System.String" AsString=""/>
+    <Parameter Name="Ticket" DataType="System.String" AsString=""/>
+    <Parameter Name="Attempt" DataType="System.String" AsString=""/>
+    <Parameter Name="Tester" DataType="System.String" AsString=""/>
+    <Parameter Name="Applicant" DataType="System.String" AsString=""/>
+    <Parameter Name="date" DataType="System.String" AsString=""/>
+  </Dictionary>
+  
+  <ReportPage Name="Page1" PaperWidth="215.9" PaperHeight="279.4" RawPaperSize="1"
+              LeftMargin="12.7" TopMargin="12.7" RightMargin="12.7" BottomMargin="12.7"
+              Watermark.Font="Arial, 60pt" LastPageSource="256" FirstPageSource="256">
+
+    <PageHeaderBand Name="PageHeader1" Width="720.09" Height="85.05">
+
+      <TableObject Name="TblHeader" Left="0" Top="0" Width="718.2" Height="85.05" Border.Lines="All">
+        <TableColumn Name="HdrCol1" Width="141.75"/>
+        <TableColumn Name="HdrCol2" Width="141.75"/>
+        <TableColumn Name="HdrCol3" Width="132.3"/>
+        <TableColumn Name="HdrCol4" Width="302.4"/>
+
+        <TableRow Name="HdrRow1" Height="28.35">
+          <TableCell Name="HdrCell1_1" Border.Lines="All">
+            <PictureObject Name="Logo" Left="0" Top="0" Width="141.75" Height="28.35" Border.Lines="All"
+                           SizeMode="Zoom" ImageFormat="Bmp"
+                           Image="Qk1WEAMAAAAAADYAAAAoAAAAmAEAAHsAAAABACAAAAAAAAAAAADEDgAAxA4AAAAAAAAAAAAA"/>
+          </TableCell>
+
+          <TableCell Name="HdrCell1_2" ColSpan="2" Border.Lines="All">
+            <TextObject Name="Text_Title" Left="0" Top="0" Width="274.05" Height="28.35"
+                        Text="EVIDENCIA DE PRUEBAS DE SOFTWARE"
+                        HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="HdrCell1_3" Border.Lines="All"/>
+
+          <TableCell Name="HdrCell1_4" Border.Lines="All">
+            <TextObject Name="Txt_Code" Left="0" Top="0" Width="302.4" Height="28.35"
+                        Text="TEC-FOR-018" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="HdrRow2" Height="37.8">
+          <TableCell Name="HdrCell2_1" Border.Lines="All"/>
+
+          <TableCell Name="HdrCell2_2" Border.Lines="All" Fill.Color="224,224,224">
+            <TextObject Name="TxtEstado" Left="0" Top="0" Width="141.75" Height="37.8"
+                        Text="ESTADO ORIGINAL" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+
+          <TableCell Name="HdrCell2_3" Border.Lines="All" Fill.Color="224,224,224">
+            <TextObject Name="TxtClasif" Left="0" Top="0" Width="132.3" Height="37.8"
+                        Text="CLASIFICACIÓN&#13;&#10;INTERNO"
+                        HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+
+          <TableCell Name="HdrCell2_4" Border.Lines="All">
+            <TextObject Name="TxtPagina" Left="0" Top="0" Width="302.4" Height="37.8"
+                        Text="PÁGINA&#13;&#10;[Page] DE [TotalPages#]"
+                        HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="HdrRow3" Height="18.9">
+          <TableCell Name="HdrCell3_1" Border.Lines="All"/>
+          <TableCell Name="HdrCell3_2" Border.Lines="All">
+            <TextObject Name="TxtVersion" Left="0" Top="0" Width="141.75" Height="18.9"
+                        Text="VERSIÓN 1" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="HdrCell3_3" Border.Lines="All">
+            <TextObject Name="TxtFecha" Left="0" Top="0" Width="132.3" Height="18.9"
+                        Text="15-JUN-2022" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="HdrCell3_4" Border.Lines="All"/>
+        </TableRow>
+      </TableObject>
+    </PageHeaderBand>
+
+    <DataHeaderBand Name="DataHeader1" Top="88" Width="720.09" Height="113.4">
+      <TableObject Name="TblMeta" Left="0" Top="0" Width="718.2" Height="113.4" Border.Lines="All">
+        <TableColumn Name="MetaCol1" Width="141.75"/>
+        <TableColumn Name="MetaCol2" Width="217.35"/>
+        <TableColumn Name="MetaCol3" Width="122.85"/>
+        <TableColumn Name="MetaCol4" Width="236.25"/>
+
+        <TableRow Name="MetaRow1" Height="28.35">
+          <TableCell Name="MetaCell1_1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="MetaLblSystem" Text="SISTEMA" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="MetaCell1_2" Border.Lines="All">
+            <TextObject Name="MetaValSystem" Text="[System]" VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="MetaCell1_3" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="MetaLblEnv" Text="AMBIENTE" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="MetaCell1_4" Border.Lines="All">
+            <TextObject Name="MetaValEnv" Text="[Environment]" VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="MetaRow2" Height="28.35">
+          <TableCell Name="MetaCell2_1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="MetaLblFecha" Text="FECHA" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="MetaCell2_2" Border.Lines="All">
+            <TextObject Name="MetaValFecha" Text="[date]" VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="MetaCell2_3" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="MetaLblTicket" Text="N° TICKET" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="MetaCell2_4" Border.Lines="All">
+            <TextObject Name="MetaValTicket" Text="[Ticket]" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="MetaRow3" Height="28.35">
+          <TableCell Name="MetaCell3_1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="MetaLblIntento" Text="INTENTO" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="MetaCell3_2" Border.Lines="All">
+            <TextObject Name="MetaValIntento" Text="[Attempt]" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="MetaCell3_3" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="MetaLblTester" Text="PROBADOR" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="MetaCell3_4" Border.Lines="All">
+            <TextObject Name="MetaValTester" Text="[Tester]" VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+        </TableRow>
+      </TableObject>
+
+      <TextObject Name="MetaBottomStrip" Top="94.5" Width="718.2" Height="18.9"
+                  Border.Lines="All" Fill.Color="224,224,224"
+                  HorzAlign="Center" VertAlign="Center" Font="Century Gothic, 10pt, style=Bold"/>
+    </DataHeaderBand>
+
+    <DataBand Name="Data1" Top="204" Width="720.09" Height="650" CanGrow="true" DataSource="TestCaseReport">
+
+      <TableObject Name="TblInfo" Left="0" Top="0" Width="718.2" Height="113.4" Border.Lines="All">
+        <TableColumn Name="InfoC1" Width="141.75"/>
+        <TableColumn Name="InfoC2" Width="396.9"/>
+        <TableColumn Name="InfoC3" Width="122.85"/>
+        <TableColumn Name="InfoC4" Width="56.7"/>
+
+        <TableRow Name="InfoR1" Height="18.9">
+          <TableCell Name="InfoR1C1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblPrueba" Text="PRUEBA" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="InfoR1C2" Border.Lines="All">
+            <TextObject Name="ValPrueba" Text="[TestCaseReport.TestName]" VertAlign="Center"
+                        Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="InfoR1C3" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblNro" Text="N° Prueba" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="InfoR1C4" Border.Lines="All">
+            <TextObject Name="ValNro" Text="[Row#]" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="InfoR2" Height="18.9">
+          <TableCell Name="InfoR2C1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblModulo" Text="MODULO" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="InfoR2C2" Border.Lines="All">
+            <TextObject Name="ValModulo" Text="([TestCaseReport.HttpMethod]) [TestCaseReport.Url]"
+                        VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="InfoR2C3" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblAprobado" Text="APROBADO" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="InfoR2C4" Border.Lines="All">
+            <TextObject Name="ValAprobado" Text="[TestCaseReport.AllAssertionsPassed]"
+                        HorzAlign="Center" VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="InfoR3" Height="37.8">
+          <TableCell Name="InfoR3C1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblRes" Text="RESULTADOS&#13;&#10;ESPERADOS" HorzAlign="Center"
+                        VertAlign="Center" Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="InfoR3C2" Border.Lines="All" ColSpan="3">
+            <TextObject Name="ValRes" Text="[TestCaseReport.Description]" VertAlign="Center"
+                        CanGrow="true" Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="InfoR3C3" Border.Lines="All"/>
+          <TableCell Name="InfoR3C4" Border.Lines="All"/>
+        </TableRow>
+
+        <TableRow Name="InfoR4" Height="18.9">
+          <TableCell Name="InfoR4C1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblObs" Text="OBSERVACIONES" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="InfoR4C2" Border.Lines="All" ColSpan="3">
+            <TextObject Name="ValObs" Text="" VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="InfoR4C3" Border.Lines="All"/>
+          <TableCell Name="InfoR4C4" Border.Lines="All"/>
+        </TableRow>
+      </TableObject>
+
+      <TableObject Name="TblIO" Left="0" Top="132.3" Width="718.2" Height="85.05" Border.Lines="All">
+        <TableColumn Name="IOC1" Width="141.75"/>
+        <TableColumn Name="IOC2" Width="576.45"/>
+
+        <TableRow Name="IOR1" Height="18.9">
+          <TableCell Name="LblStatus" Border.Lines="All" Border.Color="81,139,65" Border.Style="Dash">
+            <TextObject Name="TxtLblStatus" Text="StatusCode" HorzAlign="Center" VertAlign="Center"
+                        Font="Consolas, 10pt, style=Bold" TextFill.Color="81,192,169"/>
+          </TableCell>
+          <TableCell Name="ValStatus" Border.Lines="All" Border.Color="81,139,65" Border.Style="Dash">
+            <TextObject Name="TxtValStatus" Text="[TestCaseReport.StatusCode]" Padding="10,0,10,0"
+                        VertAlign="Center" Font="Consolas, 10pt" TextFill.Color="73,142,198"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="IOR2" Height="28.35">
+          <TableCell Name="LblEntrada" Border.Lines="All" Border.Color="81,139,65" Border.Style="Dash">
+            <TextObject Name="TxtLblEntrada" Text="Entrada" HorzAlign="Center" VertAlign="Center"
+                        Font="Consolas, 10pt, style=Bold" TextFill.Color="81,192,169"/>
+          </TableCell>
+          <TableCell Name="ValEntrada" Border.Lines="All" Border.Color="81,139,65" Border.Style="Dash">
+            <TextObject Name="TxtValEntrada" Text="[TestCaseReport.Input]" Padding="10,5,10,5"
+                        CanGrow="true" VertAlign="Center" Font="Consolas, 9pt" TextFill.Color="214,156,131"/>
+          </TableCell>
+        </TableRow>
+
+        <TableRow Name="IOR3" Height="28.35">
+          <TableCell Name="LblSalida" Border.Lines="All" Border.Color="81,139,65" Border.Style="Dash">
+            <TextObject Name="TxtLblSalida" Text="Salida" HorzAlign="Center" VertAlign="Center"
+                        Font="Consolas, 10pt, style=Bold" TextFill.Color="81,192,169"/>
+          </TableCell>
+          <TableCell Name="ValSalida" Border.Lines="All" Border.Color="81,139,65" Border.Style="Dash">
+            <TextObject Name="TxtValSalida" Text="[TestCaseReport.Output]" Padding="10,5,10,5"
+                        CanGrow="true" VertAlign="Center" Font="Consolas, 9pt" TextFill.Color="214,156,131"/>
+          </TableCell>
+        </TableRow>
+      </TableObject>
+
+      <TextObject Name="GreenStrip1" Top="226.8" Width="718.2" Height="9.45"
+                  Border.Lines="All" Fill.Color="189,219,169"
+                  HorzAlign="Center" VertAlign="Center" Font="Century Gothic, 10pt, style=Bold"/>
+
+      <TableObject Name="TblSolic" Left="0" Top="238.05" Width="718.2" Height="18.9" Border.Lines="All">
+        <TableColumn Name="SolC1" Width="141.75"/>
+        <TableColumn Name="SolC2" Width="396.9"/>
+        <TableColumn Name="SolC3" Width="122.85"/>
+        <TableColumn Name="SolC4" Width="56.7"/>
+
+        <TableRow Name="SolR1" Height="18.9">
+          <TableCell Name="SolR1C1" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblSolic" Text="SOLICITANTE" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="SolR1C2" Border.Lines="All">
+            <TextObject Name="ValSolic" Text="[Applicant]" VertAlign="Center" Font="Century Gothic, 10pt"/>
+          </TableCell>
+          <TableCell Name="SolR1C3" Border.Lines="All" Fill.Color="208,229,193">
+            <TextObject Name="LblConforme" Text="CONFORME" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="SolR1C4" Border.Lines="All"/>
+        </TableRow>
+      </TableObject>
+
+      <TextObject Name="LblEvidencia" Top="259.2" Width="718.2" Height="18.9"
+                  Border.Lines="All" Fill.Color="189,219,169"
+                  Text="EVIDENCIA" HorzAlign="Center" VertAlign="Center"
+                  Font="Century Gothic, 10pt, style=Bold"/>
+
+      <TableObject Name="TblEvHeader" Left="0" Top="280.35" Width="718.2" Height="18.9" Border.Lines="All">
+        <TableColumn Name="EHCol1" Width="359.1"/>
+        <TableColumn Name="EHCol2" Width="359.1"/>
+        <TableRow Name="EHR1" Height="18.9">
+          <TableCell Name="EH1" Border.Lines="All" Fill.Color="189,219,169">
+            <TextObject Name="TxtAntes" Text="ANTES DEL TESTEO" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+          <TableCell Name="EH2" Border.Lines="All" Fill.Color="189,219,169">
+            <TextObject Name="TxtDespues" Text="DESPUÉS DEL TESTEO" HorzAlign="Center" VertAlign="Center"
+                        Font="Century Gothic, 10pt, style=Bold"/>
+          </TableCell>
+        </TableRow>
+      </TableObject>
+
+      <TableObject Name="TblEvPics" Left="0" Top="301.5" Width="718.2" Height="368.55" Border.Lines="All">
+        <TableColumn Name="EPCol1" Width="359.1"/>
+        <TableColumn Name="EPCol2" Width="359.1"/>
+        <TableRow Name="EPR1" Height="368.55">
+          <TableCell Name="EP1" Border.Lines="All">
+            <PictureObject Name="PicAntes" Left="9.45" Top="9.45" Width="340.2" Height="349.65"
+                           Border.Lines="All" Border.Color="Gainsboro"
+                           SizeMode="Zoom" ImageLocation="[TestCaseReport.BeforeImagePath]"/>
+          </TableCell>
+          <TableCell Name="EP2" Border.Lines="All">
+            <PictureObject Name="PicDespues" Left="9.45" Top="9.45" Width="340.2" Height="349.65"
+                           Border.Lines="All" Border.Color="Gainsboro"
+                           SizeMode="Zoom" ImageLocation="[TestCaseReport.AfterImagePath]"/>
+          </TableCell>
+        </TableRow>
+      </TableObject>
+
+      <TextObject Name="GreenStrip2" Top="673.65" Width="718.2" Height="9.45"
+                  Font="Consolas, 10pt, style=Bold" TextFill.Color="214,156,131"/>
+    </DataBand>
+  </ReportPage>
+</Report>

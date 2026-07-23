@@ -1,0 +1,14 @@
+Update Check Time: 18446744015658427
+Update check: https://update-mar.libreoffice.org/update/check/1/LibreOffice/e07d0a63a46349d29051da79b1fde8160bab2a89/Windows_x86/LOOnlineUpdater
+Download: https://update-mar.libreoffice.org/update/check/1/LibreOffice/e07d0a63a46349d29051da79b1fde8160bab2a89/Windows_x86/LOOnlineUpdater
+Download File: https://update-pool.libreoffice.org/25.2.4.3/LibreOffice_25.2.4.3_Windows_x86_33e196637044ead23f5c3226cde09b47731f7e27_from_e07d0a63a46349d29051da79b1fde8160bab2a89_partial.mar; FileName: update.mar
+Download: https://update-pool.libreoffice.org/25.2.4.3/LibreOffice_25.2.4.3_Windows_x86_33e196637044ead23f5c3226cde09b47731f7e27_from_e07d0a63a46349d29051da79b1fde8160bab2a89_partial.mar
+TempFile: file:///C:/Users/KEVIN~1.LEO/AppData/Local/Temp/lu382487m3u6g.tmp/lu382487m3u6i.tmp
+Destination File: file:///C:/Fuentes/UnitTestChance/lo_runtime/LibreOffice_Program/program/../program/../../../Data/settings/updates/0/update.mar
+Calling the updater with parameters: 
+Patch Dir: C:\Fuentes\UnitTestChance\Data\settings\updates\0
+Install Dir: C:\Fuentes\UnitTestChance\lo_runtime\LibreOffice_Program
+Working Dir: C:\Fuentes\UnitTestChance\lo_runtime\LibreOffice_Program
+soffice Path: C:\Fuentes\UnitTestChance\lo_runtime\LibreOffice_Program\program
+Old and new Build ID are the same. No Updating took place.
+Removing: file:///C:/Fuentes/UnitTestChance/lo_runtime/LibreOffice_Program/program/../program/../../../Data/settings/updates/0/update.mar

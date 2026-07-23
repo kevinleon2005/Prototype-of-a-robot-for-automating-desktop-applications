@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "dgSpecHash": "d3gVubvyF+w=",
+  "success": true,
+  "projectFilePath": "C:\\Fuentes\\UnitTestFlexoScanner\\Tests\\ReportRunner\\ReportRunner.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\fastreport.compat\\2026.1.4\\fastreport.compat.2026.1.4.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\fastreport.core\\2026.1.4-demo\\fastreport.core.2026.1.4-demo.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\fastreport.datavisualization\\2026.1.4\\fastreport.datavisualization.2026.1.4.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.3.2\\microsoft.codeanalysis.analyzers.3.3.2.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\microsoft.codeanalysis.common\\4.0.1\\microsoft.codeanalysis.common.4.0.1.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\microsoft.codeanalysis.csharp\\4.0.1\\microsoft.codeanalysis.csharp.4.0.1.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\microsoft.codeanalysis.visualbasic\\4.0.1\\microsoft.codeanalysis.visualbasic.4.0.1.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.9\\microsoft.netcore.platforms.3.1.9.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\microsoft.win32.systemevents\\4.7.0\\microsoft.win32.systemevents.4.7.0.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.collections.immutable\\5.0.0\\system.collections.immutable.5.0.0.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.drawing.common\\4.7.3\\system.drawing.common.4.7.3.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.memory\\4.5.4\\system.memory.4.5.4.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.reflection.metadata\\5.0.0\\system.reflection.metadata.5.0.0.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\5.0.0\\system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.security.cryptography.cng\\4.7.0\\system.security.cryptography.cng.4.7.0.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.security.cryptography.pkcs\\4.7.0\\system.security.cryptography.pkcs.4.7.0.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.text.encoding.codepages\\4.5.1\\system.text.encoding.codepages.4.5.1.nupkg.sha512",
+    "C:\\Users\\Kevin.leon\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "FastReport.Core 2026.1.4-demo depends on FastReport.Compat (>= 2026.1.4-demo) but FastReport.Compat 2026.1.4-demo was not found. FastReport.Compat 2026.1.4 was resolved instead.",
+      "projectPath": "C:\\Fuentes\\UnitTestFlexoScanner\\Tests\\ReportRunner\\ReportRunner.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Fuentes\\UnitTestFlexoScanner\\Tests\\ReportRunner\\ReportRunner.csproj",
+      "libraryId": "FastReport.Compat",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    },
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "FastReport.Core 2026.1.4-demo depends on FastReport.DataVisualization (>= 2026.1.4-demo) but FastReport.DataVisualization 2026.1.4-demo was not found. FastReport.DataVisualization 2026.1.4 was resolved instead.",
+      "projectPath": "C:\\Fuentes\\UnitTestFlexoScanner\\Tests\\ReportRunner\\ReportRunner.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Fuentes\\UnitTestFlexoScanner\\Tests\\ReportRunner\\ReportRunner.csproj",
+      "libraryId": "FastReport.DataVisualization",
+      "targetGraphs": [
+        "net8.0-windows"
+      ]
+    }
+  ]
+}

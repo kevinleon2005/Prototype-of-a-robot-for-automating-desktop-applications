@@ -1,0 +1,60 @@
+[14:41:12.371] === flow_create_report_pdf_ok ===
+[14:41:19.920] Cliente 'Thomas Colombia' seleccionado
+[14:41:19.946] Click en menú 'Reportes' OK
+[14:41:19.955] Vista de Reportes lista
+[14:41:19.978] Click 'Crear reporte PDF' OK
+[14:41:19.979] Esperando inputs de fecha...
+[14:41:19.990] Inputs de fecha visibles
+[14:41:20.004] Valores actuales -> start:'2026-03-09' end:'2026-03-09' | target -> start:'2026-09-02' end:'2026-09-03'
+[14:41:20.005] Orden seguro: END primero (target start > current end)
+[14:41:20.021] set_end => {'ok': True, 'value': '2026-09-03'}
+[14:41:20.087] set_start => {'ok': True, 'value': '2026-09-02'}
+[14:41:20.098] Valores finales -> start:'2026-09-02' end:'2026-09-03'
+[14:41:20.100] SET DATES RESULT: {'v1': '2026-09-02', 'v2': '2026-09-03'}
+[14:41:20.120] Click 'Crear reporte' => {'ok': True}
+[14:41:20.921] OK -> start:2026-09-02 end:2026-09-03
+[14:43:43.570] === flow_create_report_pdf_ok ===
+[14:43:51.337] Cliente 'Thomas Colombia' seleccionado
+[14:43:51.367] Click en menú 'Reportes' OK
+[14:43:51.375] Vista de Reportes lista
+[14:43:51.393] Click 'Crear reporte PDF' OK
+[14:43:51.394] Esperando inputs de fecha...
+[14:43:51.409] Inputs de fecha visibles
+[14:43:51.420] Valores actuales -> start:'2026-03-09' end:'2026-03-09' | target -> start:'2026-02-09' end:'2026-03-09'
+[14:43:51.421] Orden natural: START -> END
+[14:43:51.437] set_start => {'ok': True, 'value': '2026-02-09'}
+[14:43:51.503] set_end => {'ok': True, 'value': '2026-03-09'}
+[14:43:51.520] Valores finales -> start:'2026-02-09' end:'2026-03-09'
+[14:43:51.521] SET DATES RESULT: {'v1': '2026-02-09', 'v2': '2026-03-09'}
+[14:43:51.544] Click 'Crear reporte' => {'ok': True}
+[14:43:52.346] OK -> start:2026-02-09 end:2026-03-09
+[14:55:13.645] === flow_create_report_pdf_error ===
+[14:55:21.315] Cliente 'Thomas Colombia' seleccionado
+[14:55:21.346] Click en menú 'Reportes' OK
+[14:55:21.356] Vista de Reportes lista
+[14:55:21.379] Click 'Crear reporte PDF' OK (error case)
+[14:55:21.380] Esperando inputs de fecha...
+[14:55:21.396] Inputs de fecha visibles
+[14:55:21.410] Valores actuales -> start:'2026-03-09' end:'2026-03-09' | target -> start:'2027-09-02' end:'2027-09-03'
+[14:55:21.411] Orden seguro: END primero (target start > current end)
+[14:55:21.428] set_end => {'ok': True, 'value': '2027-09-03'}
+[14:55:21.493] set_start => {'ok': True, 'value': '2027-09-02'}
+[14:55:21.508] Valores finales -> start:'2027-09-02' end:'2027-09-03'
+[14:55:21.509] SET DATES RESULT: {'v1': '2027-09-02', 'v2': '2027-09-03'}
+[14:55:21.533] Click 'Crear reporte' => {'ok': True}
+[14:55:22.335] ERROR case -> start:2027-09-02 end:2027-09-03
+[14:59:15.315] === flow_create_report_excel_ok ===
+[14:59:23.936] Cliente 'Thomas Colombia' seleccionado
+[14:59:23.973] Click en menú 'Reportes' OK
+[14:59:23.983] Vista de Reportes lista
+[14:59:24.022] Click 'Crear reporte PDF' OK
+[14:59:24.023] Esperando inputs de fecha...
+[14:59:24.055] Inputs de fecha visibles
+[14:59:24.074] Valores actuales -> start:'2026-03-09' end:'2026-03-09' | target -> start:'2026-02-09' end:'2026-03-09'
+[14:59:24.076] Orden natural: START -> END
+[14:59:24.093] set_start => {'ok': True, 'value': '2026-02-09'}
+[14:59:24.155] set_end => {'ok': True, 'value': '2026-03-09'}
+[14:59:24.166] Valores finales -> start:'2026-02-09' end:'2026-03-09'
+[14:59:24.167] SET DATES RESULT: {'v1': '2026-02-09', 'v2': '2026-03-09'}
+[14:59:24.190] Click 'Crear reporte' => {'ok': True}
+[14:59:24.992] OK -> start:2026-02-09 end:2026-03-09
